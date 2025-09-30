@@ -13,7 +13,7 @@ const CardPizza = ({ name, price, ingredients, img }) => {
                     </ul>
                 </div>
                 <div className="mt-auto">
-                    <h4 className="text-success mb-3">Precio: ${price.toLocaleString()}</h4>
+                    <h4 className="text-success mb-3">Precio: ${price}</h4>
                     
                     <div className="d-flex justify-content-between">
                         <button className="btn btn-outline-dark">👀 Ver Más</button>

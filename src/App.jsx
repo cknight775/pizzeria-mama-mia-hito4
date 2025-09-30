@@ -2,19 +2,15 @@ import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Navbar from './components/Navbar';
 import Cart from './components/Cart';
-import Home from './components/Home';
+import Pizza from './components/Pizza';
 import Footer from './components/Footer';
-// import RegisterPage from './components/RegisterPage';
-// import LoginPage from './components/LoginPage';
 
 function App() {
   return (
     <>
       <Navbar />
-      <Home />
+      <Pizza />
       <Cart />
-      {/* <RegisterPage /> */}
-      {/* <LoginPage /> */}
       <Footer />
     </>
   )
