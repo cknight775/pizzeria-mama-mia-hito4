@@ -6,7 +6,11 @@ const CardPizza = ({ name, price, ingredients, img }) => {
                 <h5 className="card-title">Pizza {name}</h5>
                 <div className="mb-3">
                     <p className="text-muted mb-1">Ingredientes:</p>
-                    <p className="small">🍕 {ingredients.join(", ")}</p>
+                    <ul className="list-unstyled small">
+                        {ingredients.map((ingredient, index) => (
+                            <li key={index}>🍕 {ingredient}</li>
+                        ))}
+                    </ul>
                 </div>
                 <div className="mt-auto">
                     <h4 className="text-success mb-3">Precio: ${price.toLocaleString()}</h4>
